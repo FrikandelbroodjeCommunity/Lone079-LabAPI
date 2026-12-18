@@ -14,7 +14,7 @@ public class Lone079 : Plugin<Config>
         " A LabAPI plugin for SCP:Secret Laboratory that transforms SCP-079 into a random SCP if it becomes the last SCP alive.";
 
     public override string Author => "Naxefir";
-    public override Version Version => new(1, 0, 0);
+    public override Version Version => new(1, 0, 1);
     public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
 
     public static Lone079 Instance;
